@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title }}</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>{{ title }}</h1>
+    <p>{{ history.description }}</p>
+    <h3>События:</h3>
+    <ul>
+    {% for event in history.events %}
+        <li>{{ event }}</li>
+    {% endfor %}
+    </ul>
+    <a href="{% url 'history_index' %}">Назад</a>
+</body>
+</html>
